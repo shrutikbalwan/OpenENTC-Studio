@@ -19,9 +19,9 @@ export function render() {
     <div class="app-shell">
       <button class="skip-link" data-action="skip-to-main">Skip to the lab</button>
       <header class="topbar">
-        <button class="brand" data-action="home" aria-label="Open Mission control">
+        <button class="brand" data-action="home">
           <span class="brand-mark"><i></i><i></i><i></i></span>
-          <span><b>OpenENTC</b><small>STUDIO / ALPHA 01</small></span>
+          <span><b>OpenENTC</b> <small>STUDIO / ALPHA 01</small></span>
         </button>
         <div class="project-title">
           <span class="status-dot"></span>
