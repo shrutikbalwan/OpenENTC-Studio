@@ -74,6 +74,7 @@ test('accessibility checks use a pinned axe-core and run in the browser journeys
   assert.match(axe, /^\d+\.\d+\.\d+$/, 'pinned exactly');
   assert.ok(read('docs/dependencies.md').includes(`| \`axe-core\` | ${axe} | MPL-2.0`), 'the dependency register records the pinned version');
   assert.match(read('tests/e2e/accessibility.e2e.mjs'), /wcag22aa/);
+  assert.ok(read('docs/accessibility.md').includes(`axe-core ${axe}, WCAG`), 'accessibility documentation records the pinned version');
   assert.match(read('docs/accessibility.md'), /not a WCAG conformance claim/i);
 });
 

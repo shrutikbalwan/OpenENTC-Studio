@@ -10,7 +10,7 @@ disabled users has been done yet.
 
 | Check | Scope |
 |---|---|
-| axe-core 4.13.0, WCAG 2.0/2.1/2.2 A and AA rules | Home and all 43 modules (default view), in the dark and light themes; the command palette, the help dialog and the AI assistant settings |
+| axe-core 4.14.0, WCAG 2.0/2.1/2.2 A and AA rules | Home and all 43 modules (default view), in the dark and light themes; the command palette, the help dialog and the AI assistant settings |
 | Text alternatives | Every `svg`, `canvas` and `img` either has a text alternative (`role="img"` and `aria-label`, or `alt`) or is marked decorative (`aria-hidden`) |
 | Skip link | The first Tab reaches "Skip to the lab", which moves focus to the workspace |
 | Reflow (WCAG 1.4.10) | No module scrolls sideways at 390 px and 768 px wide |
